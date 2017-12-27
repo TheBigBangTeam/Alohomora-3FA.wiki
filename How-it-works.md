@@ -1,0 +1,2 @@
+# The following chart explains the mechanism used by Alohomora-3FA:
+![security_chart.svg](https://cdn.rawgit.com/an4cr0n/8e15f76aaced4ad75a4b2fad241edb57/raw/c12879f96af6150a80b53c8df3e7eb351b558724/security_chart.svg)
