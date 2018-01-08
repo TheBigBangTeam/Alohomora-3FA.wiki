@@ -1,0 +1,11 @@
+# General mechanism used by Alohomora-3FA
+![security_chart.svg](https://cdn.rawgit.com/an4cr0n/8e15f76aaced4ad75a4b2fad241edb57/raw/c12879f96af6150a80b53c8df3e7eb351b558724/security_chart.svg)
+
+Chart created using [mscgen.js]( https://mscgen.js.org/), code used to generate [here](https://gist.githubusercontent.com/an4cr0n/b0c571a60c713ac7ada27f208227db5f/raw/6cdb0a1f90c40760501cd954d3db5ec36a5c5600/gistfile1.txt).
+
+# Explanation of the image
+## General case
+At the first the person will arrive in front of the port. He needs to pass the cart in front of the RFID card reader. The data will be sent to the remote server, which will control the validity. After that, before unlocking the PIN, the server will check if the person is enabled to enter at that time and at that day (time control). The user will now type his personal PIN. The server will receive the data and check the validity and integrity. If everything has been done correctly, the door will open.
+## Secondary cases
+* If the RFID is invalid or incorrect, the system will immediately stop the authentication procedure and reset the last one
+* If the PIN is invalid or incorrect, the system will immediately stop the authentication procedure and reset the last one
