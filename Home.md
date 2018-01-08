@@ -8,4 +8,4 @@ Currently is under development, so feel free to suggest changes
 <br />
 Pages:
 
-* [General](https://github.com/TheBigBangTeam/Alohomora-3FA/wiki/How-it-works)
+* [General](https://github.com/TheBigBangTeam/Alohomora-3FA/wiki/General)
