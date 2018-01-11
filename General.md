@@ -5,7 +5,16 @@ Chart created using [mscgen.js]( https://mscgen.js.org/), code used to generate 
 
 # Explanation of the image
 ## General case
-At the first the person will arrive in front of the port. He needs to pass the cart in front of the RFID card reader. The data will be sent to the remote server, which will control the validity. After that, before unlocking the PIN, the server will check if the person is enabled to enter at that time and at that day (time control). The user will now type his personal PIN. The server will receive the data and check the validity and integrity. If everything has been done correctly, the door will open.
+In this section it will be explained the normal behaviour of the system and how the user has to interact with it.
+* The user will arrive in front of the port. 
+* The user has to pass the card in front of the RFID card reader. 
+* The data will be sent to the remote server, which will control the validity. 
+* Before unlocking the PIN authentication mechanism, the server will check if the user is enabled to enter at that time and at that day (time control). 
+* The user will now type his personal PIN.
+* The server will receive the data and check the validity and integrity.
+<br />
+If everything has been done correctly, the door will open, but only for a certain amount of time (see the door page for more information).
 ## Secondary cases
+In this section all the non-standard cases will be listed and explained.
 * If the RFID is invalid or incorrect, the system will immediately stop the authentication procedure and reset the last one
 * If the PIN is invalid or incorrect, the system will immediately stop the authentication procedure and reset the last one
