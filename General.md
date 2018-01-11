@@ -14,7 +14,9 @@ In this section it will be explained the normal behaviour of the system and how 
 * The server will receive the data and check the validity and integrity.
 <br />
 If everything has been done correctly, the door will open, but only for a certain amount of time (see the door page for more information).
+<br />
+
 ## Secondary cases
 In this section all the non-standard cases will be listed and explained.
-* If the RFID is invalid or incorrect, the system will immediately stop the authentication procedure and reset the last one
-* If the PIN is invalid or incorrect, the system will immediately stop the authentication procedure and reset the last one
+* If the RFID is invalid or incorrect, the system will immediately stop the authentication procedure and reset the last one. The user has to do from the beginning all the actions for the standard authentication.
+* If the PIN is invalid or incorrect, the system will immediately stop the authentication procedure and reset the last one. The user has to do from the beginning all the actions for the standard authentication.
