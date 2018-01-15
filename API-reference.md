@@ -9,3 +9,14 @@ It needs a body (JSON or x-www-form-urlencoded) with the following parameters:<b
 It needs a body (JSON or x-www-form-urlencoded) with the parameters to change from this list:<br>
      {username, name, surname, email, password, privileges, pin, rfidTag}
 * DELETE /users/:id - Deletes a specific user
+
+***
+* POST /devices - Creates a new device <br>
+It needs a body (JSON or x-www-form-urlencoded) with the following parameters:<br>
+     {building, description, functionality}
+* GET /devices - Returns all devices data
+* GET /devices/:id - Returns a specific device data by ID
+* PUT /devices/:id - Updates a device <br>
+It needs a body (JSON or x-www-form-urlencoded) with the following parameters:<br>
+     {building, description, functionality}
+* DELETE /devices/:id - Deletes a specific API by it's ID
