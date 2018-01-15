@@ -35,3 +35,7 @@ It needs a body (JSON or x-www-form-urlencoded) with the following parameters:<b
 * **GET /** - Gets all statistics
 
 # USER API route: /api/user
+* **GET /** - Gets self info, you need a Authorization header like this: 'Authorization':'Bearer ${token}'
+* **POST /** - Logins user<br>
+It needs a body (JSON or x-www-form-urlencoded) with the following parameters:<br>
+     {username,password}
