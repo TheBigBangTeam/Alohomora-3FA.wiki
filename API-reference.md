@@ -20,3 +20,18 @@ It needs a body (JSON or x-www-form-urlencoded) with the following parameters:<b
 It needs a body (JSON or x-www-form-urlencoded) with the following parameters:<br>
      {building, description, functionality}
 * **DELETE /devices/:id** - Deletes a specific API by it's ID
+
+# AUTHENTICATION API route: /api/authenticate
+## To use this route you need a bearer token to Authenticate the Device and send it via an Authorization header like this:'Authorization':'Bearer ${token}'
+* **GET /:rfid** - Sends request to unlock PIN
+* **GET /:rfid/:pin** - Sends request to unlock the Door
+
+# LOGS API route: /api/logs
+## To use this route you need a bearer token to Authenticate the User and send it via an Authorization header like this:'Authorization':'Bearer ${token}'
+* **GET /** - Gets all logs
+
+# STATISTICS API route: /api/stats
+## To use this route you need a bearer token to Authenticate the User and send it via an Authorization header like this:'Authorization':'Bearer ${token}'
+* **GET /** - Gets all statistics
+
+# USER API route: /api/user
