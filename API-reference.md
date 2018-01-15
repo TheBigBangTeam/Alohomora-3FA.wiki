@@ -1,0 +1,11 @@
+# ADMIN API route: /api/admin
+## To use this route you need a bearer token and send it via an Authorization header like this: 'Authorization':'Bearer ${token}'
+* GET /users   - Returns all users data
+* GET /users/:id - Get a specific user data by ID
+* POST /users  - Creates a user<br>
+It needs a body (JSON or x-www-form-urlencoded) with the following parameters:<br>
+     {username, name, surname, email, password, privileges, pin, rfidTag}
+* PUT /users/:id - Updates a specific user<br>
+It needs a body (JSON or x-www-form-urlencoded) with the parameters to change from this list:<br>
+     {username, name, surname, email, password, privileges, pin, rfidTag}
+* DELETE /users/:id - Deletes a specific user
