@@ -10,5 +10,5 @@ All the information regarding the use and the installation of this project are d
 Pages:
 
 * [General](https://github.com/TheBigBangTeam/Alohomora-3FA/wiki/General)
-* [Prototype Hardware]()
+* [Prototype Hardware](https://github.com/TheBigBangTeam/Alohomora-3FA/wiki/Prototype-Hardware)
 * [API](https://github.com/TheBigBangTeam/Alohomora-3FA/wiki/API-reference)
