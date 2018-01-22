@@ -1,1 +1,1 @@
-T2sgeW91IGhhdmUgdGhlIHJpZ2h0IHRvIG1vZGlmeSB0aGlzLg==
+![Halohomora Logo](https://github.com/TheBigBangTeam/Alohomora-3FA/blob/hardware-arduino/docs/Halohomora-logo.png)
