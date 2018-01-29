@@ -22,10 +22,13 @@ Il prototipo è stato costruito all'interno di una scatola per motivi accademici
 Questa configurazione può essere utilizzata anche in un caso reale, regolando la corsa del servo per agire correttamente sulla maniglia del varco, oppure sostituendo il servo con un attuatore elettrico ed associarlo ad un varco a serratura elettrica. Precisazione: in un caso reale sarebbe necessario utilizzare un Arduino Mega con modulo wifi (ATTENZIONE: il codice attuale di Arduino non sarà compatibile).
 
 _File_
+
 I file da caricare in Arduino sono:
-* **alohomora.ino** , alloggiato nella cartella /hardware/arduino
+* **alohomora.ino** , alloggiato nella cartella /hardware/arduino .
+
 I file da caricare in NodeMCU sono:
-* **init.lua application.lua wifi-credential.lua keypad.lua** , alloggiati nella cartella /hardware/nodemcu
+* **init.lua application.lua wifi-credential.lua keypad.lua** , alloggiati nella cartella /hardware/nodemcu .
+
 I file con schemi, disegni, diagrammi e documentazioni possono essere trovati in:
 * /hardware/schematics_doc
 
