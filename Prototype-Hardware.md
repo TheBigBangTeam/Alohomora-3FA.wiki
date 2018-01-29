@@ -15,7 +15,7 @@ Nel nostro caso è stato utilizzato il seguente hardware:
 * Arduino Nano (non originale)
 * NodeMCU v2
 * Servomotore da modellismo (stock Axial scx-10)
-* Mifare RC52 rfid reader
+* Mifare RC522 rfid reader
 * Tastiera a membrana 4x4
 
 Nel nostro caso il prototipo è stato costruito all'interno di una scatola per motivi accademici. La stessa configurazione può essere applicata ad un caso reale, regolando la corsa del servo per agire correttamente sulla maniglia del nostro varco.
