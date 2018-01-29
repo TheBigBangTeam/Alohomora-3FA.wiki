@@ -1,5 +1,6 @@
 ## Prototype Schematic
 
+![Schematic](https://github.com/TheBigBangTeam/Alohomora-3FA/blob/master/hardware/schematics_docs/Alohomora-3FA_Schematic_Fritzing_bb.png)
 
 ## Prototype Images
 
