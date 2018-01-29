@@ -23,14 +23,16 @@ Questa configurazione può essere utilizzata anche in un caso reale, regolando l
 
 _File_
 
-I file da caricare in Arduino sono:
-* **alohomora.ino** , alloggiato nella cartella /hardware/arduino .
+I file da caricare in Arduino (situati nella cartella **/hardware/arduino**) sono:
+* **alohomora.ino**
 
-I file da caricare in NodeMCU sono:
-* **init.lua application.lua wifi-credential.lua keypad.lua** , alloggiati nella cartella /hardware/nodemcu .
+I file da caricare in NodeMCU (situati nella cartella **/hardware/nodemcu**) sono:
+* **init.lua** 
+* **application.lua**
+* **wifi-credential.lua**
+* **keypad.lua**
 
-I file con schemi, disegni, diagrammi e documentazioni possono essere trovati in:
-* /hardware/schematics_doc
+I file con schemi, disegni, diagrammi e documentazioni possono essere trovati in **/hardware/schematics_doc**
 
 _Note_
 * Modificare le credenziali wifi con le proprie nel file **wifi-credential.lua** 
