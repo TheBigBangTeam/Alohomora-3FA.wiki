@@ -9,8 +9,8 @@
 ***
 
 ### Italian
-Nelle immagini si può vedere un test pratico(un prototipo) del nostro progetto. Questa configurazione hardaware è stata messa insieme con materiali a nostra disposizione. in un caso reale sarebbe stato ottimale utilizzare un Arduino Mega con modulo wifi (Il codice Arduino attuale non è compatibile). 
-Nel nostro caso è stato utilizzato il seguente hardware:
+Nelle immagini si può vedere un test pratico (un prototipo) del nostro progetto. Questa configurazione hardware è stata creata con materiali a nostra disposizione.<br /> 
+Per il prototipo è stato utilizzato il seguente hardware:
 
 * Arduino Nano (non originale)
 * NodeMCU v2
@@ -18,8 +18,8 @@ Nel nostro caso è stato utilizzato il seguente hardware:
 * Mifare RC522 rfid reader
 * Tastiera a membrana 4x4
 
-Nel nostro caso il prototipo è stato costruito all'interno di una scatola per motivi accademici. La stessa configurazione può essere applicata ad un caso reale, regolando la corsa del servo per agire correttamente sulla maniglia del nostro varco.
-Un'ottimo uso sarebbe quello di sostituire il servo con un attuatore elettrico ed associarlo ad un varco a serratura elettrica.
+Il prototipo è stato costruito all'interno di una scatola per motivi accademici.<br />
+Questa configurazione può essere utilizzata anche in un caso reale, regolando la corsa del servo per agire correttamente sulla maniglia del varco, oppure sostituendo il servo con un attuatore elettrico ed associarlo ad un varco a serratura elettrica. Precisazione: in un caso reale sarebbe necessario utilizzare un Arduino Mega con modulo wifi (ATTENZIONE: il codice attuale di Arduino non sarà compatibile).
 
 _Note_
 * Modificare le credenziali wifi con le proprie nel file **wifi-credential.lua** 
