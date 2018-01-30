@@ -40,3 +40,31 @@ _Note_
 
 
 ### English
+On the images you can see a prototype of our project. This hardware configuration has been created with DIY materials.<br /> 
+For the prototype we used the following hardware:
+
+* Arduino Nano (not original)
+* NodeMCU v2
+* Modeling servomotor (stock Axial scx-10)
+* Mifare RC522 rfid reader
+* 4x4 membrane keyboard
+
+The prototype has been built in a box for academic purposes.<br />
+This configuration can be also used in a real case, by adjusting the servomotor travel for acting correctly on the opening's handle or by substituting the servomotor with an electric actuator and associate it with an electric lock gate. Clarification: in a real case it would have been necessary the use of an Arduino Mega with wifi module (ATTENTION: the Arduino's current source code will not be compatible).
+
+_File_
+
+Files that have to to be uploaded into Arduino (you can find them on the folder **/hardware/arduino**) are:
+* **alohomora.ino**
+
+Files that have to to be uploaded into NodeMCU (you can find them on the folder **/hardware/nodemcu**) are:
+* **init.lua** 
+* **application.lua**
+* **wifi-credential.lua**
+* **keypad.lua**
+
+Files with schemas, drawings, diagrams and documentation can be found on **/hardware/schematics_doc**
+
+_Note_
+* Modify the wifi credentials with yours on the file **wifi-credential.lua** 
+* Modeling servomotors don't have a stroke of 180° but of 120°. Consider this factor during calibration
