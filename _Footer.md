@@ -1,1 +1,1 @@
-![Halohomora Logo](https://github.com/TheBigBangTeam/Alohomora-3FA/blob/hardware-arduino/docs/Halohomora-logo.png)
+![Alohomora Logo](https://github.com/TheBigBangTeam/Alohomora-3FA/blob/hardware-arduino/docs/Halohomora-logo.png)
