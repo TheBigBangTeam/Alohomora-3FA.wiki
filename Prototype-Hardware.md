@@ -8,7 +8,7 @@
 ![2](https://github.com/TheBigBangTeam/Alohomora-3FA/blob/master/hardware/schematics_docs/prototype%20images/2.JPG)
 ***
 
-### **Italian**
+## **Italian**
 Nelle immagini si può vedere un test pratico (un prototipo) del nostro progetto. Questa configurazione hardware è stata creata con materiali a nostra disposizione.<br /> 
 Per il prototipo è stato utilizzato il seguente hardware:
 
@@ -20,7 +20,7 @@ Per il prototipo è stato utilizzato il seguente hardware:
 
 Il prototipo è stato costruito all'interno di una scatola per motivi accademici.<br />
 Questa configurazione può essere utilizzata anche in un caso reale, regolando la corsa del servo per agire correttamente sulla maniglia del varco, oppure sostituendo il servo con un attuatore elettrico ed associarlo ad un varco a serratura elettrica. Precisazione: in un caso reale sarebbe necessario utilizzare un Arduino Mega con modulo wifi (ATTENZIONE: il codice attuale di Arduino non sarà compatibile).
-## in generale
+### in generale
 * I file con schemi, disegni, diagrammi e documentazioni possono essere trovati in **/hardware/schematics_doc**
 
 
@@ -57,10 +57,15 @@ I file da caricare in NodeMCU (situati nella cartella **/hardware/nodemcu**) son
 * _wifi-credential.lua_
 * _keypad.lua_
 ### Note
+* I moduli utili (non tutti necessari, almeno per ora) da compilare nel firmware sono:
+     - bit,encoder,crypto,encoder,file,gpio,http,net,node,pwm,spi,tmr,uart,websocket,wifi
 * Modificare le credenziali wifi con le proprie nel file **wifi-credential.lua**
 
 
-### **English**
+***
+
+
+## **English**
 On the images you can see a prototype of our project. This hardware configuration has been created with DIY materials.<br /> 
 For the prototype we used the following hardware:
 
